@@ -97,6 +97,7 @@
 - **Dual B.S. in Physics and Mathematics**, Florida Atlantic University (`06/2012 – 05/2017`, Boca Raton, FL)
 
 **Certifications**
+- National Association of Rocketry (NAR): [High Power Rocketry Certification — Level 1](https://ac31415.github.io/certificates/nar_card.jpg) (`Dec. 2026`, NAR #128374 · Valid thru `11/2027`)
 - CodePath Certificate: [Intro to Android Development](https://www.linkedin.com/in/wen-chung-cheng-10960278/details/certifications/1760774269463/single-media-viewer/?type=DOCUMENT&profileId=ACoAABB2lhkB3nSqKyYRBhXqira-vZnhE15h00k) (`Sep. 2025`)
 - CodePath Certificate: [Intro to iOS Development](https://www.linkedin.com/in/wen-chung-cheng-10960278/details/certifications/1760774089613/single-media-viewer/?type=DOCUMENT&profileId=ACoAABB2lhkB3nSqKyYRBhXqira-vZnhE15h00k) (`May 2025`)
 - CodePath Certificate: [Intro to Web Development](https://www.linkedin.com/in/wen-chung-cheng-10960278/details/certifications/1760773703297/single-media-viewer/?type=DOCUMENT&profileId=ACoAABB2lhkB3nSqKyYRBhXqira-vZnhE15h00k) (`May 2025`)
